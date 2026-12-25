@@ -1,32 +1,77 @@
-# Digital Literacy & AI Portfolio
+# 💻 Digital Literacy & AI 
 
 
 
-## About Me
+## 👋 **About Me**
 
-- I am a first-year ICT / Computer Science (Software Engineering) student at the **Cambodia Academy of Digital Technology (CADT)** in Phnom Penh.
-- This repository documents my weekly reflections, verification habits, and safe project practices from the **Digital Literacy & AI** course.
-- [Optional: Add one short sentence about your current learning focus, e.g., C++, Git, or technical writing.]
+- 🎓 I’m Sao Visal.I am a first-year ICT / Computer Science (Software Engineering) student at the **Cambodia Academy of Digital Technology (CADT)** in Phnom Penh.
 
-## What I Learned
+- 📚 This repository documents my weekly reflections, verification habits, and safe project practices from the **Digital Literacy & AI** course.
 
-- **Information Literacy & Search:** Turned broad topics into focused research questions, built Boolean search strings (`AND`, `OR`, `NOT`), and scored sources with the CRAAP test.
-- **Synthesis, Citation & Ethics:** Built synthesis matrices, wrote PEEL paragraphs, paraphrased honestly, cited in APA 7 / IEEE, checked Creative Commons licences, and protected my digital footprint.
-- **How LLMs Work & Verification:** Learned tokenization and next-token prediction, identified hallucinations (factual, fabricated sources, logical, code), and verified claims using primary sources.
-- **Prompt Engineering & Governance:** Applied the 5-Part Formula, few-shot examples, chain-of-thought, and iterative review while following Fairness, Transparency, Accountability, and Privacy principles.
-- **Research & Portfolio Workflows:** Matched AI tools to tasks (Perplexity, NotebookLM, Semantic Scholar, Canva), managed references in Zotero, and audited AI drafts before committing to GitHub.
 
-## Tools I Use
+## 🧠 **What I Learned**
 
-- **Version Control & Portfolio:**  GitHub, Markdown (`README.md`)
-- **Research & Citations:** Google Scholar, Semantic Scholar, Zotero
-- **AI Assistants (Drafting & Checking Only):** ChatGPT, Gemini, Perplexity, NotebookLM *(always verified against original sources)*
-- **Notes & Design:** Canva, Notion *(optional)*
+### **1. 🔍 Information Literacy & Search**
 
-## Contact
+- Turned broad topics into focused research questions (**who**, **what**, **where**) and planned searches with **KWHL**.
 
-- **GitHub:** `https://github.com/saovisal041vasil-lab/Visal-Sao/edit/main/README.md`
-- **Facebook:** ` https://www.facebook.com/share/1EpHAvP4Gc/?mibextid=wwXIfr`
+- Built Boolean search strings (`AND`, `OR`, `NOT`, quotes, and filters) to control result counts.
+
+- Scored sources with the **CRAAP test** (0–10) and identified warning signs of online scams and fake posts.
+
+### **2. 📝 Synthesis, Citation & Digital Ethics**
+
+- Built synthesis matrices to spot consensus, contradictions, and gaps, and wrote **PEEL** paragraphs.
+
+- Practised honest paraphrasing, avoided plagiarism, cited in **APA 7** and **IEEE**, and disclosed AI use.
+
+- Distinguished misinformation, disinformation, and malinformation, checked Creative Commons licences, and protected my digital footprint.
+
+### **3. 🤖 How AI Works & Verification**
+
+- Learned how LLMs process tokens and predict the next word, along with their limits (context window, knowledge cutoff, randomness).
+
+- Identified four types of hallucinations: **factual**, **fabricated sources**, **logical**, and **code**.
+
+- Verified AI answers using primary sources such as **Google Scholar**, `doi.org`, and official websites.
+
+### **4. ✍️ Prompt Engineering & AI Governance**
+
+- Applied the **5-Part Formula** (Role, Context, Task, Format, Constraints), few-shot examples, chain-of-thought, and iterative refinement.
+
+- Followed the four AI ethics principles: **Fairness**, **Transparency**, **Accountability**, and **Privacy**.
+
+- Kept prompts safe by never pasting passwords, IDs, financial details, or private data.
+
+### **5. 🛠️ Research Tools & Portfolio Workflows**
+
+- Matched AI tools to tasks: **Perplexity** (web search with links), **NotebookLM** (source-grounded), **Semantic Scholar**, and **Canva**.
+
+- Organised references and notes in **Zotero** to support honest citation.
+
+- Audited AI drafts against real work before committing to a public GitHub repository.
+
+---
+
+## 🧰 **Tools I Use**
+
+- **💻 Version Control & Portfolio:**  GitHub, Markdown (`README.md`)
+
+- **📖 Research & Citations:** Google Scholar, Semantic Scholar, Zotero
+
+- **🤖 AI Assistants (Drafting & Checking Only):** ChatGPT, Gemini, Perplexity, NotebookLM *(always verified against original sources)*
+
+- **🎨 Notes & Design:** Canva, *(optional)*
+
+---
+
+## 📬 **Contact**
+
+- **🐙 GitHub:** `https://github.com/saovisal041vasil-lab/Visal-Sao/edit/main/README.md`
+
+- **💼 Facebook:** `https://www.facebook.com/share/1EpHAvP4Gc/?mibextid=wwXIfr]`
+
+
 
 
 
